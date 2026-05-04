@@ -45,6 +45,16 @@ My GitHub presence is focused on practical resources that connect research, gove
 - [Blackboard Quiz Generator](https://github.com/musaabhasan/BlackboardQuizGenerator)  
   A C# project for converting text-based questions into Blackboard LMS import formats.
 
+## Recent Open Source Contributions
+
+Recent work is focused on security tooling, governance documentation, LMS developer workflows, and practical hardening:
+
+- [WPScan](https://github.com/wpscanteam/wpscan/pull/2003): hardened default runtime file paths to reduce shared temporary directory risk.
+- [Totara Docker Dev](https://github.com/totara/totara-docker-dev/pulls?q=is%3Apr+author%3Amusaabhasan): added PHP container locales, Composer workflow support, and image smoke checks.
+- [Wazuh documentation](https://github.com/wazuh/wazuh-documentation/pulls?q=is%3Apr+author%3Amusaabhasan): improved deployment and Windows log path documentation.
+- [OWASP projects](https://github.com/pulls?q=is%3Apr+author%3Amusaabhasan+org%3AOWASP): contributed AI security, SAMM, and cheat sheet improvements.
+- [NVIDIA garak](https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3Amusaabhasan): improved local Hugging Face model path handling.
+
 ## Research Areas
 
 My research and academic work spans cybersecurity, machine learning, IoT, communication systems, digital systems, and educational technology.
