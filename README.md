@@ -36,6 +36,9 @@ My GitHub presence is focused on practical resources that connect research, gove
 - [MCP Agent Security Kit](https://github.com/musaabhasan/mcp-agent-security-kit)
   Practical audit CLI, threat model, control matrix, and launch checklist for securing MCP servers and agentic AI tool access.
 
+- [Multilingual Certificate Issuer](https://github.com/musaabhasan/multilingual-certificate-issuer)
+  Secure PHP/MySQL platform scaffold for Arabic/English certificate design, PDF/A generation, encrypted SMTP delivery, and throttled distribution queues.
+
 - [AI Security Governance Toolkit](https://github.com/musaabhasan/ai-security-governance-toolkit)  
   Practical governance controls, templates, evidence registers, playbooks, and policy-as-code examples for AI, LLM, agentic, EdTech, and regulated environments.
 
